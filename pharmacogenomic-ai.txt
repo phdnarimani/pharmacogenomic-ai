@@ -1,0 +1,12 @@
+pharmacogenomic-ai/
+│
+├── app.py
+├── requirements.txt
+├── setup.py
+├── config.py
+├── README.md
+│
+└── templates/
+    ├── index.html
+    ├── patient_input.html
+    └── results.html
